@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/static/css/main.4418047f.css",
+    "main.js": "/static/js/main.cc4f472f.js",
+    "static/media/hero-house.jpg": "/static/media/hero-house.6370c9d8b7c2e6cd9c41.jpg",
+    "static/media/gift-cards.jpg": "/static/media/gift-cards.0490455900d3b2457636.jpg",
+    "index.html": "/index.html",
+    "main.4418047f.css.map": "/static/css/main.4418047f.css.map",
+    "main.cc4f472f.js.map": "/static/js/main.cc4f472f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4418047f.css",
+    "static/js/main.cc4f472f.js"
+  ]
+}
